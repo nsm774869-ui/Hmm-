@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Forever ❤️</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family: "Georgia", serif;
+}
+body{
+  margin:0;
+  padding:20px;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  color:#222;
+  text-align:center;
+}
+h1{color:#c9184a;}
+
+button{
+  padding:15px 35px;
+  border:none;
+  border-radius:40px;
+  font-size:1.1rem;
+  font-weight:700;
+  cursor:pointer;
+  margin:15px;
+}
+#yes{background:#ff2f6d;color:white;}
+#no{background:#333;color:white;}
+
+#story{
+  max-width:900px;
+  margin:30px auto;
+  text-align:justify;
+  font-size:18px;
+  line-height:1.9;
+  display:none;
+}
+
+#nextBtn{display:none;background:#c9184a;color:white;}
+
+#gift{
+  display:none;
+  font-size:120px;
+  cursor:pointer;
+  animation:bounce 1.5s infinite;
+}
+@keyframes bounce{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-15px)}
+}
+
+#ring{
+  display:none;
+  font-size:120px;
+  animation:pop 0.6s ease forwards;
+}
+@keyframes pop{
+  from{transform:scale(0);opacity:0}
+  to{transform:scale(1);opacity:1}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Will You Be Mine Forever? 💍</h1>
+
+<div id="buttons">
+  <button id="yes">YES ❤️</button>
+  <button id="no">NO 💔</button>
+</div>
+
+<!-- Song -->
+<iframe id="music" width="1" height="1"
+src="https://www.youtube.com/embed/qoqlJGOQtuQ?start=415&end=450&autoplay=0&controls=0&loop=1&playlist=qoqlJGOQtuQ"
+allow="autoplay">
+</iframe>
+
+<div id="story">
+<p>
+From the very first moment you became a part of my life, something inside me changed in a way I can never fully explain. It wasn’t dramatic or sudden; it was quiet, deep, and beautiful, like a feeling that had always been waiting for you. With you, I learned what love truly means—not just happiness, but patience, understanding, respect, and choosing someone every single day. You are the thought that stays with me in silence, the smile that comes without reason, and the comfort I feel even when the world feels heavy.
+</p>
+
+<p>
+Every conversation with you feels like home. Every laugh we share feels like a memory I want to keep forever. You have seen me at my best and my worst, yet you still choose to stay, and that means more to me than words can ever express. Loving you is not about perfection; it is about growth, trust, and standing together no matter what life brings. I don’t want a perfect story—I want a real one, with you, where we grow older, wiser, and stronger together.
+</p>
+
+<p>
+When I think about the future, I don’t see luxury or dreams without meaning. I see simple moments—holding your hand, supporting each other, celebrating small victories, and facing challenges side by side. I see a life where we choose love even on difficult days, where we never give up on each other, and where our bond becomes stronger with time. You are not just someone I love; you are the person I choose, again and again.
+</p>
+
+<p>
+Today, I am standing here with my heart open, honest, and vulnerable, asking you something that means everything to me. I don’t promise a life without problems, but I promise a life where you will never face them alone. I promise loyalty, respect, care, and a love that will never fade. If forever has a meaning, it is you. And if love has a purpose, it is to walk this journey with you—hand in hand, heart to heart.
+</p>
+</div>
+
+<button id="nextBtn">Next ➜</button>
+
+<div id="gift">🎁</div>
+<div id="ring">💍</div>
+
+<script>
+const yesBtn = document.getElementById("yes");
+const noBtn = document.getElementById("no");
+const story = document.getElementById("story");
+const nextBtn = document.getElementById("nextBtn");
+const gift = document.getElementById("gift");
+const ring = document.getElementById("ring");
+const music = document.getElementById("music");
+
+yesBtn.onclick = () => {
+  music.src = music.src.replace("autoplay=0","autoplay=1");
+  story.style.display = "block";
+  yesBtn.style.display = "none";
+  noBtn.style.display = "none";
+  setTimeout(()=>nextBtn.style.display="inline-block",2500);
+};
+
+noBtn.onclick = () => {
+  alert("Please don’t say no… my heart is choosing you 💔");
+};
+
+nextBtn.onclick = () => {
+  nextBtn.style.display="none";
+  gift.style.display="block";
+};
+
+gift.onclick = () => {
+  gift.style.display="none";
+  ring.style.display="block";
+};
+</script>
+
+</body>
+  </html>
